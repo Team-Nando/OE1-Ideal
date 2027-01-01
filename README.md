@@ -35,7 +35,7 @@ All the instructions will be in the **`ipynb`** file.
 
 Arthur Gonçalves Givisiez (a.goncalvesgivisiez@unimelb.edu.au) <br>
 Andres Avila Rojas (aavilarojas@student.unimelb.edu.au)  
-Nando Ochoa (luis.ochoa@unimelb.edu.au ; https://sites.google.com/view/luisfochoa)
+Nando Ochoa (luis.ochoa@unimelb.edu.au ; https://team-nando.github.io/)
 
 ## Acknowledgements
 We acknowledge AusNet Services for providing the data listed below, which was essential to create this repository.
